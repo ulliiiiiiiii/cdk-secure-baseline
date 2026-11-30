@@ -4,6 +4,12 @@ Secure-by-default building blocks for the AWS CDK. Every construct is checked ag
 [cdk-nag](https://github.com/cdklabs/cdk-nag) **AwsSolutions** rules in its tests, without a
 single suppression. A control test proves the check actually catches an insecure resource.
 
+## Install
+
+```sh
+npm install github:ulliiiiiiiii/cdk-secure-baseline
+```
+
 ## Constructs
 
 ### `SecureVpc`: a network that is safe to build on
